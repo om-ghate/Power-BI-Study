@@ -1,0 +1,18 @@
+TrainingID,EmployeeID,TrainingName,CompletionDate
+1,1,"Leadership Skills",2023-10-20
+2,2,"Sales Techniques",2023-09-15
+3,3,"Project Management",2023-11-05
+4,5,"Time Management",2023-07-25
+5,6,"Customer Service Training",2023-06-10
+6,8,"Technical Skills Development",2023-10-12
+7,9,"Conflict Resolution",2023-11-18
+8,10,"Data Analysis Fundamentals",2023-08-05
+9,11,"Presentation Skills",2023-07-15
+10,12,"Team Building Workshop",2023-09-30
+11,13,"Problem-Solving Techniques",2023-10-22
+12,14,"Ethical Practices in Workplace",2023-06-28
+13,15,"Leadership Development Program",2023-11-10
+14,16,"Sales Management Training",2023-09-05
+15,18,"Digital Marketing Course",2023-07-30
+16,19,"Financial Planning Workshop",2023-10-08
+17,20,"HR Policies and Compliance",2023-11-25

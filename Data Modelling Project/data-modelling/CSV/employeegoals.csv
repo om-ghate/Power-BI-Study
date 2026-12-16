@@ -1,0 +1,29 @@
+GoalID,EmployeeID,GoalDescription,GoalDeadline
+1,1,"Complete sales training",2023-11-15
+2,1,"Achieve 10% increase in sales",2023-12-31
+3,2,"Complete project management course",2023-10-30
+4,2,"Submit project report",2023-11-15
+5,3,"Learn new programming language",2023-11-30
+6,3,"Contribute to open-source project",2023-12-15
+7,4,"Attend leadership workshop",2023-10-20
+8,4,"Initiate team-building activities",2023-11-30
+9,5,"Complete Project X milestones",2022-12-31
+10,5,"Increase sales by 15%",2022-12-15
+11,6,"Improve customer satisfaction ratings",2022-11-15
+12,6,"Enhance product development skills",2022-12-31
+13,7,"Learn advanced data analysis techniques",2022-10-30
+14,7,"Contribute to team innovation",2022-11-30
+15,9,"Acquire new certifications",2022-12-15
+16,9,"Improve time management skills",2022-11-30
+17,10,"Complete leadership training program",2022-10-31
+18,10,"Develop effective communication skills",2022-11-30
+19,15,"Enhance project management abilities",2022-12-31
+20,16,"Increase productivity by 20%",2022-11-15
+21,17,"Achieve sales targets",2022-12-15
+22,7,"Improve client relations",2022-11-30
+23,18,"Expand knowledge in software development",2022-10-30
+24,8,"Contribute to company-wide initiatives",2022-11-15
+25,19,"Complete training on new technologies",2022-11-30
+26,19,"Lead team projects",2022-12-31
+27,20,"Enhance customer support strategies",2022-12-15
+28,13,"Develop leadership skills",2022-11-30

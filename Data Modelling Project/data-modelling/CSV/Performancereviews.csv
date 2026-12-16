@@ -1,0 +1,11 @@
+ReviewID,EmployeeID,ReviewDate,Reviewer,PerformanceScore,Feedback
+1,1,2022-05-15,"Manager A",90,"Great performance overall."
+2,2,2022-06-20,"Manager B",85,"Shows improvement but needs to work on time management."
+3,3,2022-07-25,"Manager C",75,"Needs improvement in communication skills."
+4,4,2022-08-10,"Manager A",92,"Exceeds expectations in teamwork."
+5,5,2022-09-05,"Manager B",88,"Excellent work ethic and dedication."
+6,6,2022-10-12,"Manager C",80,"Consistently meets expectations."
+7,7,2022-11-18,"Manager A",94,"Outstanding performance in all areas."
+8,8,2022-12-22,"Manager B",86,"Shows potential but needs more focus."
+9,9,2023-01-30,"Manager C",78,"Struggles with meeting deadlines."
+10,10,2023-02-28,"Manager A",91,"Demonstrates strong leadership skills."
